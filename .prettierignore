@@ -9,3 +9,6 @@ worker-configuration.d.ts
 docs/
 # Moteur du cube porté depuis le prototype (lignes denses volontaires)
 src/scripts/cube-home.js
+
+# Sous-agents du skill Impeccable (fichiers tiers, gardés tels quels)
+.claude/agents/impeccable-*.md
