@@ -13,6 +13,7 @@ export default tseslint.config(
       'node_modules/',
       'worker-configuration.d.ts',
       '.lighthouseci/',
+      '.claude/skills/',
     ],
   },
   js.configs.recommended,
