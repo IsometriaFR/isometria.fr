@@ -1,9 +1,9 @@
 name: Deploy
 
-# Chaque push sur main (après le quality gate) part en préprod : https://preprod.isometria.fr
-# Lighthouse audite ensuite la préprod réelle ; s'il échoue, la production n'est pas déployée.
-# La production (https://isometria.fr) suit, après approbation manuelle sur l'environnement
-# GitHub « production » (Settings → Environments → production → Required reviewers).
+# Après un CI vert sur main, la production (https://isometria.fr) est déployée
+# après approbation manuelle sur l'environnement GitHub « production »
+# (Settings → Environments → production → Required reviewers).
+# La préprod a été retirée le 2026-11-30, le temps de revoir le site.
 on:
   workflow_run:
     workflows: [CI]
@@ -20,66 +20,13 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  preprod:
-    name: Préprod
+  production:
+    name: Production
     if: >-
       vars.CLOUDFLARE_ACCOUNT_ID != '' &&
       ((github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
        (github.event.workflow_run.conclusion == 'success' &&
         github.event.workflow_run.event == 'push'))
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
-    environment:
-      name: preprod
-      url: https://preprod.isometria.fr
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
-
-      - uses: actions/setup-node@v5
-        with:
-          node-version-file: .nvmrc
-          cache: npm
-
-      - run: npm ci
-
-      - name: Build (préprod)
-        run: npm run build
-        env:
-          CLOUDFLARE_ENV: preprod
-
-      - name: Déploiement préprod
-        run: npx wrangler deploy --message "preprod ${SHA::7}"
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
-          SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
-
-      - name: Attente de la préprod
-        run: curl -fsS -o /dev/null --retry 10 --retry-delay 3 --retry-all-errors https://preprod.isometria.fr
-
-      - name: Lighthouse CI sur la préprod (mobile, médiane de 3 passes)
-        run: npm run lighthouse
-        env:
-          LHCI_URL: https://preprod.isometria.fr
-
-      - name: Résumé Lighthouse
-        if: always()
-        run: node scripts/lighthouse-summary.mjs >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Rapports Lighthouse
-        if: always()
-        uses: actions/upload-artifact@v5
-        with:
-          name: lighthouse-preprod
-          path: .lighthouseci/
-          include-hidden-files: true
-          if-no-files-found: ignore
-
-  production:
-    name: Production
-    needs: preprod
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment:

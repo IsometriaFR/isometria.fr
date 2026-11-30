@@ -1,8 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   // Production : worker « isometria », servi sur https://isometria.fr
-  // Préproduction : worker « isometria-preprod » (env « preprod »), servi sur https://preprod.isometria.fr
-  // Le build choisit l'environnement via la variable CLOUDFLARE_ENV (voir .github/workflows/).
   "name": "isometria",
   "compatibility_date": "2026-03-13",
   "compatibility_flags": ["nodejs_compat"],
@@ -23,19 +21,7 @@
   "vars": {
     "ENVIRONMENT": "production",
   },
-  "env": {
-    "preprod": {
-      // Les « vars » et « routes » ne sont pas héritées : on les redéclare ici.
-      "workers_dev": true,
-      // URLs d'aperçu par pull request : pr-<n>-isometria-preprod.<sous-domaine>.workers.dev
-      "preview_urls": true,
-      "routes": [{ "pattern": "preprod.isometria.fr", "custom_domain": true }],
-      "vars": {
-        "ENVIRONMENT": "preprod",
-      },
-    },
-  },
-  // Décommentez selon vos besoins (à redéclarer aussi dans env.preprod) :
+  // Décommentez selon vos besoins :
   // "kv_namespaces": [
   //   { "binding": "CACHE", "id": "<KV_NAMESPACE_ID>" }
   // ],
