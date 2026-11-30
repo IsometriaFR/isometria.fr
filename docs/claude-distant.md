@@ -7,7 +7,7 @@ Ce que le dépôt fournit, et ce qu'il reste à régler une fois côté claude.a
 | Élément du dépôt | Session cloud à un seul dépôt | Fil d'un Projet Claude |
 | --- | --- | --- |
 | `CLAUDE.md` | chargé | chargé |
-| Skill `.claude/skills/impeccable/` | chargé | non chargé comme skill, mais présent dans le clone : `CLAUDE.md` dit à Claude de le lire et de le suivre |
+| Skill `impeccable` (déclaré dans `skills-lock.json`) | absent du clone : `npx skills experimental_install` le restaure dans `.claude/skills/` | idem ; `CLAUDE.md` dit à Claude de le restaurer, de le lire et de le suivre |
 | Sous-agents `.claude/agents/impeccable-*.md` | chargés | non chargés ; `CLAUDE.md` prévoit le repli |
 | Hooks de `.claude/settings.json` (installation des dépendances, détecteur de design) | le hook de démarrage tourne ; les autres ne sont pas documentés | non exécutés |
 | Plugins de `.claude/settings.json` | non installés | non installés |
@@ -22,7 +22,7 @@ Ce que le dépôt fournit, et ce qu'il reste à régler une fois côté claude.a
    - `scd-astro` et `scd-spec-dev`, place de marché `https://github.com/sebc-dev/marketplace.git` ;
    - `cloudflare`, place de marché `cloudflare/skills` ;
    - `mattpocock-skills`, place de marché officielle.
-3. **Skill impeccable (facultatif).** L'activer pour le compte claude.ai le fait apparaître comme skill dans les fils. Sans cela, `CLAUDE.md` suffit : Claude lit le skill dans le clone.
+3. **Skill impeccable (facultatif).** L'activer pour le compte claude.ai le fait apparaître comme skill dans les fils. Sans cela, `CLAUDE.md` suffit : Claude restaure le skill depuis `skills-lock.json` et le lit.
 4. **Accès réseau de l'environnement.** L'accès par défaut couvre npm et `github.com`. Deux téléchargements peuvent demander d'ajouter des domaines autorisés :
    - le moteur d'impeccable, publié dans les versions GitHub de `pbakaus/impeccable` (les fichiers sont servis depuis `release-assets.githubusercontent.com` ou `objects.githubusercontent.com`) ;
    - les polices, que `npm run build` récupère chez Google (`fonts.googleapis.com`, `fonts.gstatic.com`).

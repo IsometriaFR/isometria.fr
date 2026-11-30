@@ -7,13 +7,14 @@ Site du studio Isometria : Astro 7 sur Cloudflare Workers, une page d'accueil av
 - `PRODUCT.md` : à qui parle le site, ce qu'il promet, les preuves disponibles. Ne jamais inventer de réalisation, de témoignage ni de chiffre.
 - `DESIGN.md` : le résumé du design system pour le site. La source complète est `design-system/` (livre de marque, guides, tokens, cartes de composants).
 - La page d'accueil en ligne est la norme du site : `design-system/guides/08-site.md` pour la mise en page, `design-system/guides/03-motion.md` pour la scène du cube.
-- Lancer `/impeccable` pour tout travail de design ; le skill est dans `.claude/skills/impeccable/`.
+- Lancer `/impeccable` pour tout travail de design ; le skill est déclaré dans `skills-lock.json` et s'installe dans `.claude/skills/impeccable/` avec `npx skills experimental_install`.
 
 ## Sessions distantes (Projets Claude, sessions cloud)
 
 Un fil de Projet Claude ne charge de ce dépôt que ce fichier : ni les skills de `.claude/skills/`, ni `.claude/settings.json`, ni ses hooks, ni ses plugins. Les fichiers sont pourtant bien dans le clone. Dans une session distante :
 
 - Lancer `npm ci` à la racine du dépôt avant toute commande `npm run …` (Node 22.12 ou plus).
+- Lancer `npx -y skills experimental_install` pour restaurer les skills de `skills-lock.json` (impeccable, GSAP) dans `.claude/skills/` : ce dossier n'est pas suivi par git.
 - Pour tout travail de design, si le skill `impeccable` n'apparaît pas dans la liste des skills : lire `.claude/skills/impeccable/SKILL.md` et le suivre comme s'il avait été invoqué. Son lanceur est `.claude/skills/impeccable/scripts/impeccable`, à appeler depuis la racine du dépôt ; au premier appel il télécharge son moteur depuis les versions GitHub de `pbakaus/impeccable`.
 - Si les sous-agents `impeccable-*` de `.claude/agents/` ne sont pas disponibles, faire leur passe dans le fil et le dire en une ligne.
 - Aucun hook ne tourne : lancer soi-même `.claude/skills/impeccable/scripts/impeccable detect --json src` à la fin d'un travail d'interface, puis `npm run check`.

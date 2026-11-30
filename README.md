@@ -77,7 +77,7 @@ Le dossier est ignoré par Prettier, ESLint et la vérification de types : ses f
 
 ## Travailler avec Claude
 
-`CLAUDE.md` donne à Claude les règles du projet. Le skill de design `impeccable` et ses sous-agents sont suivis dans `.claude/` ; `.claude/settings.json` déclare les plugins et les hooks. Pour les sessions distantes (Projets Claude, sessions cloud), les réglages à faire côté claude.ai sont dans [`docs/claude-distant.md`](docs/claude-distant.md).
+`CLAUDE.md` donne à Claude les règles du projet. Le skill de design `impeccable` est déclaré dans `skills-lock.json` (à restaurer avec `npx skills experimental_install`) et ses sous-agents sont suivis dans `.claude/agents/` ; `.claude/settings.json` déclare les plugins et les hooks. Pour les sessions distantes (Projets Claude, sessions cloud), les réglages à faire côté claude.ai sont dans [`docs/claude-distant.md`](docs/claude-distant.md).
 
 ## Tailwind v4
 
