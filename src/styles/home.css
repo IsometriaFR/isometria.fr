@@ -3,19 +3,19 @@
 /* Layout: page d'accueil en 5 temps (hero, 3 faces, final). Un cube-logo fixe se déplace d'un temps à l'autre ;
    sur mobile, chaque section porte sa propre copie du cube. Thème clair seul, comme le site. */
 :root {
-  --paper: #fefdf9;
-  --ink: #2b2d2b;
-  --text: #55554e;
-  --muted: #6b6b62;
-  --line: #cbc6b5;
-  --line-faint: #e2ded1;
-  --line-mid: #9c9783;
-  --sage: #2e6f6a;
-  --sage-mid: #5a9792;
-  --sage-soft: #dce9e7;
-  --sage-pale: #f0f5f4;
-  --sage-shade: #cfe1de;
-  --sage-top: #f6faf9;
+  --paper: #f5edda;
+  --ink: #25231d;
+  --text: #4a4437;
+  --muted: #5f5747;
+  --line: #c4b99e;
+  --line-faint: #dad0b7;
+  --line-mid: #968d73;
+  --sage: #265f59;
+  --sage-mid: #4f8a81;
+  --sage-soft: #d6e5df;
+  --sage-pale: #eaf1ec;
+  --sage-shade: #c3dad2;
+  --sage-top: #eef4f0;
   --f-display: var(--font-plex), system-ui, sans-serif;
   --f-body: var(--font-nunito), system-ui, sans-serif;
   --f-mono: var(--font-jet), ui-monospace, monospace;
@@ -83,7 +83,7 @@ body {
   align-items: center;
   gap: 10px;
   background: var(--ink);
-  color: #fff;
+  color: #fffcf5;
   font: 600 16px/1 var(--f-display);
   padding: 15px 22px;
   border-radius: 7px;
@@ -92,7 +92,7 @@ body {
   cursor: pointer;
 }
 .btn:hover {
-  background: #1f211f;
+  background: #1a1914;
 }
 .btn:focus-visible,
 .nav a:focus-visible {
@@ -367,7 +367,7 @@ html.lenis body {
   stroke-linejoin: round;
 }
 .rel-b .rel-top {
-  fill: #fffefb;
+  fill: #f6eedc;
 }
 .rel-b.sage .rel-side,
 .rel-b.sage .rel-top {
@@ -394,7 +394,7 @@ html.lenis body {
   fill: var(--ink);
 }
 .rel-art .rf-bar {
-  fill: #f1eee5;
+  fill: #e8dfc8;
 }
 .rel-art .rtx-h {
   font: 600 5.6px var(--f-display);
@@ -432,19 +432,19 @@ html.lenis body {
   stroke-linejoin: round;
 }
 .pop-paper {
-  fill: #f8f6ef;
+  fill: #efe6d1;
   stroke: var(--line-mid);
   stroke-width: 0.9;
   stroke-linejoin: round;
 }
 .pop-front {
-  fill: #fffefb;
+  fill: #f6eedc;
   stroke: var(--line-mid);
   stroke-width: 0.9;
   stroke-linejoin: round;
 }
 .pop-tab {
-  fill: #ece8dd;
+  fill: #e4d9c1;
   stroke: var(--line-mid);
   stroke-width: 0.9;
   stroke-linejoin: round;
@@ -454,7 +454,7 @@ html.lenis body {
   stroke: var(--sage);
 }
 .pop-piece.sage .pop-tab {
-  fill: #bcd4d0;
+  fill: #b5cec5;
   stroke: var(--sage);
 }
 .rel-art .star {
@@ -494,7 +494,7 @@ html.lenis body {
 }
 .rel-art .rtx-call {
   font: 600 2.4px var(--f-mono);
-  fill: #fff;
+  fill: #fffcf5;
   letter-spacing: 0.2px;
 }
 .rel-post {
@@ -503,7 +503,7 @@ html.lenis body {
   stroke-linejoin: round;
 }
 .rel-screw {
-  fill: #fffefb;
+  fill: #f6eedc;
   stroke: var(--line-mid);
   stroke-width: 0.6;
 }
@@ -511,51 +511,51 @@ html.lenis body {
   r: 0.9px;
 }
 .rel-art .ui-bar {
-  fill: #e6e2d6;
+  fill: #ded4bb;
 }
 .rel-art .ui-bar2 {
-  fill: #cfcab9;
+  fill: #c8bda2;
 }
 .rel-art .ui-ink {
-  fill: #45453f;
+  fill: #3e392e;
 }
 .rel-art .ui-card {
-  fill: #ffffff;
-  stroke: #cbc6b5;
+  fill: #fffcf5;
+  stroke: #c4b99e;
   stroke-width: 0.6;
   vector-effect: non-scaling-stroke;
 }
 .rel-art .ui-sunk {
-  fill: #faf7ee;
+  fill: #ede2c9;
 }
 .rel-art .ui-sage {
   fill: var(--sage);
 }
 .rel-art .ui-line {
   fill: none;
-  stroke: #cbc6b5;
+  stroke: #c4b99e;
   stroke-width: 0.6;
   stroke-linecap: round;
   vector-effect: non-scaling-stroke;
 }
 .rel-art .ui-line.faint {
-  stroke: #ece8dc;
+  stroke: #e4d9c1;
 }
 .rel-art .ui-bar2.dim {
-  fill: #5e5f58;
+  fill: #5b594d;
 }
 .rel-art .ui-sage-soft {
   fill: var(--sage-soft);
 }
 .rel-art .ui-white-dot {
-  fill: #fff;
+  fill: #fffcf5;
 }
 .rel-b.sage .rel-top {
-  fill: #f3f8f7;
+  fill: #eaf1ec;
 }
 .rel-art .ui-sage-line {
   fill: none;
-  stroke: #5a9792;
+  stroke: #4f8a81;
   stroke-width: 0.8;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -563,7 +563,7 @@ html.lenis body {
 }
 .rel-art .ui-ink-line {
   fill: none;
-  stroke: #45453f;
+  stroke: #3e392e;
   stroke-width: 0.8;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -571,7 +571,7 @@ html.lenis body {
 }
 .rel-art .ui-white-line {
   fill: none;
-  stroke: #fff;
+  stroke: #fffcf5;
   stroke-width: 0.8;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -579,21 +579,21 @@ html.lenis body {
 }
 .rel-art .ui-text {
   font-family: var(--f-body);
-  fill: #6b6b62;
+  fill: #524b3d;
 }
 .rel-art .ui-mono {
   font-family: var(--f-mono);
-  fill: #ada896;
+  fill: #726851;
 }
 .rel-art .ui-strong {
   font-family: var(--f-display);
   font-weight: 600;
-  fill: #45453f;
+  fill: #3e392e;
 }
 .rel-art .ui-white {
   font-family: var(--f-display);
   font-weight: 600;
-  fill: #fff;
+  fill: #fffcf5;
 }
 .ring-line {
   fill: none;
@@ -651,7 +651,7 @@ html.lenis body {
   stroke: none;
 }
 .socket {
-  fill: #bcd4d0;
+  fill: #b5cec5;
   stroke: var(--sage-mid);
   stroke-width: 1;
   stroke-dasharray: 4 4;

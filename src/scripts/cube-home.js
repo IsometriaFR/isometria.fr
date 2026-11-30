@@ -102,7 +102,7 @@ import { gsap, ScrollTrigger } from '@/lib/gsap';
   // floor grid in the cube's own 3D space (same yaw/pitch as the drawings), fading out radially around the cube
   const defs = el("defs", {}, svg);
   const gridGrad = el("radialGradient", { id: "gridFade", gradientUnits: "userSpaceOnUse" }, defs);
-  [[0, 1], [.35, .8], [.7, .3], [1, 0]].forEach(([o, a]) => el("stop", { offset: o, "stop-color": "#fff", "stop-opacity": a }, gridGrad));
+  [[0, 1], [.35, .8], [.7, .3], [1, 0]].forEach(([o, a]) => el("stop", { offset: o, "stop-color": "#fffcf5", "stop-opacity": a }, gridGrad));
   const gridMask = el("mask", { id: "gridMask", maskUnits: "userSpaceOnUse", x: -5000, y: -5000, width: 10000, height: 10000 }, defs);
   el("rect", { x: -5000, y: -5000, width: 10000, height: 10000, fill: "url(#gridFade)" }, gridMask);
   const gridL = el("g", { class: "floor-grid", mask: "url(#gridMask)" }, svg);
@@ -414,7 +414,7 @@ import { gsap, ScrollTrigger } from '@/lib/gsap';
   const rad = (d) => (d * Math.PI) / 180;
   const mix = (a, b, t) => a + (b - a) * t;
   const hex = (c) => [parseInt(c.slice(1, 3), 16), parseInt(c.slice(3, 5), 16), parseInt(c.slice(5, 7), 16)];
-  const LIT = hex("#F3F8F7"), SHADE = hex("#C9DDDA");
+  const LIT = hex("#EAF1EC"), SHADE = hex("#C1D8D0");
   const rgbAt = (t) => LIT.map((c, i) => Math.round(mix(c, SHADE[i], t)));
   const bodyRGB = [];
   const f2 = (n) => n.toFixed(1);
@@ -482,7 +482,7 @@ import { gsap, ScrollTrigger } from '@/lib/gsap';
       const sideN = [fv.map((x) => -x), fu, fv, fu.map((x) => -x)];
       const sideTone = sideN.map((nn) => facing(nn));
       const pts = (a) => a.map((q) => q.map(f2).join(",")).join(" ");
-      const tone = (j, sage) => sage ? (sideTone[j] > .5 ? "#A9C8C3" : "#BCD4D0") : (sideTone[j] > .5 ? "#E4E0D3" : "#EEEBE2");
+      const tone = (j, sage) => sage ? (sideTone[j] > .5 ? "#A2C0B6" : "#B5CEC5") : (sideTone[j] > .5 ? "#DCD2B9" : "#E6DCC6");
       RE.rg.style.opacity = fvis.toFixed(3);
       const slab = (B, u0, v0, w, h, z0, z1, polys, topPoly) => {
         const cs = [[u0, v0], [u0 + w, v0], [u0 + w, v0 + h], [u0, v0 + h]];
