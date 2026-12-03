@@ -20,16 +20,16 @@ La seule famille colorée de la marque. Évoque la projection isométrique du lo
 
 |Token|Hex|Usage principal|
 |---|---|---|
-|`--color-teal-50`|`#F0F5F4`|Fond ultra-discret (hover zone, section alternée)|
-|`--color-teal-100`|`#DCE9E7`|Fond de badge, info-box, primary-soft|
-|`--color-teal-200`|`#B9D3D0`|Bordure discrète sur fond teinté|
-|`--color-teal-300`|`#8FB8B3`|État désactivé d'un bouton primaire|
-|`--color-teal-400`|`#5A9792`|Hover du bouton primaire (`--color-primary-hover`)|
-|`--color-teal-500`|`#3D807A`|Variante hover alternative|
-|`--color-teal-600`|`#2E6F6A`|**Couleur primaire.** Boutons, liens, accent texte|
-|`--color-teal-700`|`#265A56`|État actif / pressed d'un bouton|
-|`--color-teal-800`|`#1B4441`|Texte sauge sur fond clair teinté|
-|`--color-teal-900`|`#10302D`|Inutilisé par défaut, réserve|
+|`--color-teal-50`|`#EAF1EC`|Fond ultra-discret (hover zone, section alternée)|
+|`--color-teal-100`|`#D6E5DF`|Fond de badge, info-box, primary-soft|
+|`--color-teal-200`|`#B2CEC5`|Bordure discrète sur fond teinté|
+|`--color-teal-300`|`#86B0A6`|État désactivé d'un bouton primaire|
+|`--color-teal-400`|`#4F8A81`|Hover du bouton primaire (`--color-primary-hover`)|
+|`--color-teal-500`|`#2F6E68`|Variante hover alternative|
+|`--color-teal-600`|`#265F59`|**Couleur primaire.** Boutons, liens, accent texte|
+|`--color-teal-700`|`#1E4D48`|État actif / pressed d'un bouton|
+|`--color-teal-800`|`#173E3A`|Texte sauge sur fond clair teinté|
+|`--color-teal-900`|`#0E2B28`|Inutilisé par défaut, réserve|
 
 ### 2.2 — Palette _Crème_ (neutres + ink)
 
@@ -37,16 +37,16 @@ Une seule échelle neutre, qui sert à la fois aux surfaces claires (50 → 500)
 
 |Token|Hex|Usage principal|
 |---|---|---|
-|`--color-cream-50`|`#FFFFFF`|Surface élevée (carte raised, modale)|
-|`--color-cream-100`|`#FFFFFE`|Surface standard (carte par défaut)|
-|`--color-cream-200`|`#FEFDF9`|**Fond de page**|
-|`--color-cream-300`|`#FAF7EE`|Surface enfoncée (bloc de code, aside)|
-|`--color-cream-400`|`#F1EDE0`|Bordure hairline standard|
-|`--color-cream-500`|`#DCD6C4`|Bordure appuyée (emphasis, focus visible)|
-|`--color-cream-600`|`#ADA896`|Texte tertiaire (meta, timestamps, hints)|
-|`--color-cream-700`|`#6B6B62`|Texte secondaire (sous-titres, labels)|
-|`--color-cream-800`|`#45453F`|Texte alternatif (réservé spécial)|
-|`--color-cream-900`|`#2B2D2B`|**Texte principal**|
+|`--color-cream-50`|`#FFFCF5`|Surface élevée (carte raised, modale)|
+|`--color-cream-100`|`#FBF6EA`|Surface standard (carte par défaut)|
+|`--color-cream-200`|`#F5EDDA`|**Fond de page**|
+|`--color-cream-300`|`#EDE2C9`|Surface enfoncée (bloc de code, aside)|
+|`--color-cream-400`|`#E0D2B3`|Bordure hairline standard|
+|`--color-cream-500`|`#C7B591`|Bordure appuyée (emphasis, focus visible)|
+|`--color-cream-600`|`#726851`|Texte tertiaire (meta, timestamps, hints)|
+|`--color-cream-700`|`#524B3D`|Texte secondaire (sous-titres, labels)|
+|`--color-cream-800`|`#3E392E`|Texte alternatif (réservé spécial)|
+|`--color-cream-900`|`#25231D`|**Texte principal**|
 
 ### 2.3 — Tokens sémantiques (working tokens)
 
@@ -92,12 +92,12 @@ Ces tokens sont **ceux qu'on utilise dans le code des pages**. Jamais appeler di
 
 |Token|Hex|Contexte|
 |---|---|---|
-|`--color-success-bg`|`#EAF2E4`|Fond d'une alerte succès|
-|`--color-success-text`|`#3B6D11`|Texte sur fond succès|
-|`--color-warning-bg`|`#FAEEDA`|Fond d'une alerte attention|
-|`--color-warning-text`|`#854F0B`|Texte sur fond attention|
-|`--color-danger-bg`|`#FCEBEB`|Fond d'une alerte erreur|
-|`--color-danger-text`|`#A32D2D`|Texte sur fond erreur|
+|`--color-success-bg`|`#E6EED8`|Fond d'une alerte succès|
+|`--color-success-text`|`#355F12`|Texte sur fond succès|
+|`--color-warning-bg`|`#F7E6C8`|Fond d'une alerte attention|
+|`--color-warning-text`|`#774509`|Texte sur fond attention|
+|`--color-danger-bg`|`#F8E1DA`|Fond d'une alerte erreur|
+|`--color-danger-text`|`#972A27`|Texte sur fond erreur|
 |`--color-info-bg`|`teal-100`|Fond d'une alerte info (réutilise la palette sauge)|
 |`--color-info-text`|`teal-700`|Texte sur fond info|
 
@@ -212,7 +212,7 @@ Une seule ombre dans tout le système. Flat-first.
 
 |Token|Valeur|Usage|
 |---|---|---|
-|`--shadow-card-hover`|`0 2px 8px rgba(43, 45, 43, 0.06)`|Hover sur carte cliquable uniquement|
+|`--shadow-card-hover`|`0 2px 8px rgba(37, 35, 29, 0.06)`|Hover sur carte cliquable uniquement|
 
 ### 4.4 — Largeurs de lecture
 
@@ -286,7 +286,7 @@ a {
   color: var(--color-primary);
   font-weight: var(--fw-medium);
   text-decoration: none;
-  border-bottom: 1px solid rgba(46, 111, 106, 0.4);
+  border-bottom: 1px solid rgba(38, 95, 89, 0.4);
   transition: border-color 120ms ease;
 }
 a:hover { border-bottom-color: var(--color-primary); }
@@ -345,7 +345,7 @@ pre {
 |Classe|Couleur|Usage|
 |---|---|---|
 |`.tok-kw`|`teal-600`|Mots-clés (return, const, function)|
-|`.tok-str`|`#6B4B3C`|Chaînes de caractères|
+|`.tok-str`|`#674635`|Chaînes de caractères|
 |`.tok-com`|`cream-600` italique|Commentaires|
 
 Les blocs de code ont deux rôles dans le contenu : **preuve** (montrer un extrait d'implémentation réelle dans un article) et **contrat** (montrer la forme exacte d'un JSON d'API dans une doc). Ils ne sont jamais décoratifs.

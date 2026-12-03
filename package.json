@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "wrangler types -c wrangler.jsonc && astro dev",
     "build": "wrangler types -c wrangler.jsonc && astro check && astro build",
-    "postbuild": "node scripts/preprod-noindex.mjs",
     "preview": "wrangler types -c wrangler.jsonc && astro build && astro preview",
     "typecheck": "wrangler types -c wrangler.jsonc && astro sync && astro check",
     "lint": "eslint .",
@@ -15,8 +14,6 @@
     "check": "npm run format:check && npm run lint && npm run typecheck",
     "lighthouse": "npx --yes @lhci/cli@0.16.1 autorun --config=lighthouserc.cjs",
     "deploy": "npm run build && wrangler deploy",
-    "deploy:preprod": "CLOUDFLARE_ENV=preprod npm run build && wrangler deploy",
-    "preview:cloudflare": "CLOUDFLARE_ENV=preprod npm run build && node scripts/preview-upload.mjs",
     "astro": "astro"
   },
   "dependencies": {

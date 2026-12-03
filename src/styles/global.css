@@ -7,54 +7,54 @@
 
 @theme {
   /* --- Couleurs : palette teal sauge ----------------------------------- */
-  --color-teal-50: #f0f5f4;
-  --color-teal-100: #dce9e7;
-  --color-teal-200: #b9d3d0;
-  --color-teal-300: #8fb8b3;
-  --color-teal-400: #5a9792;
-  --color-teal-500: #3d807a;
-  --color-teal-600: #2e6f6a;
-  --color-teal-700: #265a56;
-  --color-teal-800: #1b4441;
-  --color-teal-900: #10302d;
+  --color-teal-50: #eaf1ec;
+  --color-teal-100: #d6e5df;
+  --color-teal-200: #b2cec5;
+  --color-teal-300: #86b0a6;
+  --color-teal-400: #4f8a81;
+  --color-teal-500: #2f6e68;
+  --color-teal-600: #265f59;
+  --color-teal-700: #1e4d48;
+  --color-teal-800: #173e3a;
+  --color-teal-900: #0e2b28;
 
   /* --- Couleurs : palette crème (neutres + ink) ------------------------ */
-  --color-cream-50: #ffffff;
-  --color-cream-100: #fffffe;
-  --color-cream-200: #fefdf9;
-  --color-cream-300: #faf7ee;
-  --color-cream-400: #f1ede0;
-  --color-cream-500: #dcd6c4;
-  --color-cream-600: #ada896;
-  --color-cream-700: #6b6b62;
-  --color-cream-800: #45453f;
-  --color-cream-900: #2b2d2b;
+  --color-cream-50: #fffcf5;
+  --color-cream-100: #fbf6ea;
+  --color-cream-200: #f5edda;
+  --color-cream-300: #ede2c9;
+  --color-cream-400: #e0d2b3;
+  --color-cream-500: #c7b591;
+  --color-cream-600: #726851;
+  --color-cream-700: #524b3d;
+  --color-cream-800: #3e392e;
+  --color-cream-900: #25231d;
 
   /* --- Tokens sémantiques (working tokens) ----------------------------- */
-  --color-background: #fefdf9; /* cream-200 — fond de page */
-  --color-surface: #fffffe; /* cream-100 — carte standard */
-  --color-surface-raised: #ffffff; /* cream-50  — carte raised, modale */
-  --color-surface-sunken: #faf7ee; /* cream-300 — bloc de code, aside */
-  --color-border: #f1ede0; /* cream-400 — bordure hairline */
-  --color-border-strong: #dcd6c4; /* cream-500 — focus, état actif */
-  --color-text: #2b2d2b; /* cream-900 — texte principal */
-  --color-text-soft: #6b6b62; /* cream-700 — sous-titres, labels */
-  --color-text-muted: #ada896; /* cream-600 — meta, timestamps */
-  --color-primary: #2e6f6a; /* teal-600 — boutons, liens */
-  --color-primary-hover: #3d807a; /* teal-500 */
-  --color-primary-active: #265a56; /* teal-700 */
-  --color-primary-soft: #dce9e7; /* teal-100 — badges, info-box */
-  --color-accent-text: #2e6f6a; /* teal-600 — accent éditorial */
+  --color-background: #f5edda; /* cream-200 — fond de page */
+  --color-surface: #fbf6ea; /* cream-100 — carte standard */
+  --color-surface-raised: #fffcf5; /* cream-50  — carte raised, modale */
+  --color-surface-sunken: #ede2c9; /* cream-300 — bloc de code, aside */
+  --color-border: #e0d2b3; /* cream-400 — bordure hairline */
+  --color-border-strong: #c7b591; /* cream-500 — focus, état actif */
+  --color-text: #25231d; /* cream-900 — texte principal */
+  --color-text-soft: #524b3d; /* cream-700 — sous-titres, labels */
+  --color-text-muted: #726851; /* cream-600 — meta, timestamps */
+  --color-primary: #265f59; /* teal-600 — boutons, liens */
+  --color-primary-hover: #2f6e68; /* teal-500 */
+  --color-primary-active: #1e4d48; /* teal-700 */
+  --color-primary-soft: #d6e5df; /* teal-100 — badges, info-box */
+  --color-accent-text: #265f59; /* teal-600 — accent éditorial */
 
   /* --- États système (UI uniquement) ----------------------------------- */
-  --color-success-bg: #eaf2e4;
-  --color-success-text: #3b6d11;
-  --color-warning-bg: #faeeda;
-  --color-warning-text: #854f0b;
-  --color-danger-bg: #fcebeb;
-  --color-danger-text: #a32d2d;
-  --color-info-bg: #dce9e7; /* teal-100 (cohérence sauge) */
-  --color-info-text: #265a56; /* teal-700 */
+  --color-success-bg: #e6eed8;
+  --color-success-text: #355f12;
+  --color-warning-bg: #f7e6c8;
+  --color-warning-text: #774509;
+  --color-danger-bg: #f8e1da;
+  --color-danger-text: #972a27;
+  --color-info-bg: #d6e5df; /* teal-100 (cohérence sauge) */
+  --color-info-text: #1e4d48; /* teal-700 */
 
   /* --- Typographie : familles ------------------------------------------ */
   /* `--font-plex|nunito|jet` sont injectés à la racine par Astro Fonts API
@@ -86,7 +86,7 @@
   --radius-pill: 999px;
 
   /* --- Layout : ombre (la seule du système) ---------------------------- */
-  --shadow-card-hover: 0 2px 8px rgba(43, 45, 43, 0.06);
+  --shadow-card-hover: 0 2px 8px rgba(37, 35, 29, 0.06);
 }
 
 /* =========================================================================
@@ -204,7 +204,7 @@ a {
   color: var(--color-primary);
   font-weight: var(--fw-medium);
   text-decoration: none;
-  border-bottom: 1px solid rgba(46, 111, 106, 0.4);
+  border-bottom: 1px solid rgba(38, 95, 89, 0.4);
   transition: border-color 120ms ease;
 }
 
